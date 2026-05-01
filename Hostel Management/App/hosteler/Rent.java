@@ -29,7 +29,7 @@ class RentFrame extends BaseFrame {
                 "\r\n" + //
                 "Easypasia / JazzCash: 03331390228___\r\n" + //
                 "Bank(HBL) : 270009319304930___\r\n" + //
-                "Account Holder: Arsalan Qasim";
+                "Account Holder: Waqas Zafar";
 
         l1 = new JLabel("<html>" + txt + "</html>");
         l1.setBounds(50, 20, 400, 130);
